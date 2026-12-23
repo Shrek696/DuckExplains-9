@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<!--
+==============================================================
+   _   _ _____ __  __ _
+  | | | |_   _|  \/  | |
+  | |_| | | | | |\/| | |
+  |  _  | | | | |  | | |___
+  |_| |_| |_| |_|  |_|_____|
+
+  WHAT IS ON THE PAGE: text, buttons and the duck
+==============================================================
+
+  In this file, from top to bottom:
+  1. Page info     the title, and where the look and taps live
+  2. Drawings      the duck, the cloak, the tunnel and the small pictures
+  3. Home button   the way back to the start page
+  4. Card 1        Is this an invisible cloak?
+  5. Card 2        VPN = a private tunnel for your internet
+  6. Card 3        What can it help with?
+  7. Card 4        What can it do?
+  8. Card 5        VPN on. Can you still get tricked?
+  9. Card 6        VPN = a private tunnel for your internet
+  10. Dots + arrow where you are, and the next card
+
+  Try it: change "Tap it" and reload the page.
+==============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="What is a VPN? Turn on a private tunnel in about 30 seconds.">
+  <meta name="theme-color" content="#000000">
+  <title>What is a VPN?</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<svg class="drawings" width="0" height="0" aria-hidden="true">
+  <defs>
+    <symbol id="duck" viewBox="0 -26 240 236">
+      <path class="duck-body" d="M22 96C22 84 34 82 42 92C58 110 84 112 104 100C88 76 96 30 140 28C184 28 198 68 182 98C210 122 206 174 160 192C104 210 28 188 22 96Z"/>
+      <path d="M24 120C60 176 150 184 198 138C196 164 184 183 160 192C108 210 38 192 24 120Z" fill="#000" opacity=".17"/>
+      <path d="M66 134C84 116 126 116 142 138C130 168 86 172 66 134Z" fill="#000" opacity=".13"/>
+      <path d="M110 58C114 44 126 36 140 36" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+      <path d="M180 72C200 66 220 72 224 82C212 94 192 96 178 92Z" fill="#ff8a1f"/>
+      <path d="M182 84C198 86 212 85 224 82C212 94 192 96 178 92Z" fill="#c95a00"/>
+      <path d="M112 54L196 54L192 74C188 84 172 84 166 70L160 66L154 70C150 88 128 88 124 72L122 62L112 60Z" fill="#0b0d14" stroke="#0b0d14" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M132 76L140 60M174 74L181 60" stroke="#3fd8ff" stroke-width="5" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="feet" viewBox="0 -26 240 290">
+      <path d="M70 176V250H90M146 176V250H166" fill="none" stroke="#ff8a1f" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="cloak" viewBox="-10 -20 260 236">
+      <path d="M140 -14C190 -14 216 36 214 88C230 126 240 170 242 200Q222 216 202 202Q182 216 162 202Q142 216 122 202Q102 216 82 202Q62 216 42 202Q22 216 0 202C0 156 24 108 72 84C70 30 96 -14 140 -14Z" fill="#8fa8ff"/>
+      <path d="M140 -14C190 -14 216 36 214 88C230 126 240 170 242 200Q222 216 202 202C214 150 200 60 140 -14Z" fill="#000" opacity=".17"/>
+      <path d="M92 92L82 194M132 100L128 196" stroke="#000" stroke-width="7" stroke-linecap="round" opacity=".17"/>
+      <circle cx="128" cy="36" r="6" fill="#fff"/><circle cx="160" cy="70" r="5" fill="#fff"/><circle cx="54" cy="148" r="6" fill="#fff"/><circle cx="108" cy="150" r="5" fill="#fff"/><circle cx="164" cy="140" r="6" fill="#fff"/>
+    </symbol>
+    <symbol id="tunnel" viewBox="0 0 200 100">
+      <path d="M30 6H160Q198 6 198 52V98H30Z" fill="#8fa8ff"/>
+      <path d="M30 78H198V98H30Z" fill="#000" opacity=".17"/>
+      <path d="M80 26H112M132 26H158M98 48H130M150 48H180" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".5"/>
+      <path d="M2 98V46Q2 6 32 6Q62 6 62 46V98Z" fill="#5f78d6"/>
+      <path d="M13 98V48Q13 18 32 18Q51 18 51 48V98Z" fill="#0b0d14"/>
+    </symbol>
+    <symbol id="cloud" viewBox="0 0 100 100">
+      <path d="M26 82C12 82 3 73 3 61C3 50 12 43 23 44C23 29 35 18 50 18C64 18 74 27 76 39C89 38 97 48 97 60C97 73 88 82 74 82Z" fill="#fff"/>
+      <path d="M5 68C24 78 76 78 95 68C92 77 84 82 74 82H26C15 82 8 77 5 68Z" fill="#000" opacity=".13"/>
+    </symbol>
+    <symbol id="computer" viewBox="0 0 100 100">
+      <rect x="4" y="8" width="92" height="66" rx="9" fill="#fff"/>
+      <rect x="11" y="15" width="78" height="52" rx="3" fill="#24262d"/>
+      <path d="M41 74H59L64 90H36Z" fill="#b9bcc4"/>
+      <path d="M28 92H72" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="envelope" viewBox="0 0 100 100">
+      <rect x="5" y="18" width="90" height="64" rx="8" fill="#fff"/>
+      <path d="M9 76L38 50M91 76L62 50" stroke="#b9bcc4" stroke-width="5" stroke-linecap="round"/>
+      <path d="M9 24L50 58L91 24" fill="none" stroke="#b9bcc4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="hook" viewBox="0 0 100 100">
+      <circle cx="66" cy="12" r="8" fill="none" stroke="#c9d1dc" stroke-width="6"/>
+      <path d="M66 22V66A23 23 0 0 1 20 66V48L36 62" fill="none" stroke="#c9d1dc" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="green-check" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="46" fill="#4fdc6b"/>
+      <path d="M29 52L44 67L72 35" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="red-cross" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="46" fill="#ff4438"/>
+      <path d="M34 34L66 66M66 34L34 66" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="home-button" href="../index.html" aria-label="Start page">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11L12 4L20 11V20H14V14H10V20H4Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg>
+</a>
+
+<main id="feed" tabindex="0" aria-label="Lesson: what is a VPN?">
+
+  <section id="card-1" class="box-closed">
+    <h1>Is this an invisible cloak?</h1>
+    <button id="cloak-button" class="scene-button" aria-label="Tap the cloak">
+      <svg class="scene" viewBox="0 10 400 376" aria-hidden="true">
+        <g class="hopper"><g class="cloak-duck"><use href="#feet" x="74" y="72" width="240" height="290.0"/><use href="#duck" x="74" y="72" width="240" height="236"/></g><g class="moving-cloak"><use href="#cloak" x="28" y="32" width="316" height="286.8"/></g></g>
+      </svg>
+    </button>
+    <p aria-live="polite">Tap it</p>
+  </section>
+
+  <section id="card-2">
+    <h2>VPN = a private tunnel for your&nbsp;internet</h2>
+    <svg class="scene" viewBox="0 10 400 376" aria-hidden="true">
+      <path d="M0 356H400" stroke="#5a5e6b" stroke-width="26" stroke-linecap="round"/>
+      <path d="M10 356H390" stroke="#fff" stroke-width="5" stroke-dasharray="24 20"/>
+      <use href="#cloud" x="280" y="214" width="130" height="130"/>
+      <use href="#duck" x="-14" y="232" width="126" height="123.9"/>
+      <g class="new-tunnel"><use href="#tunnel" x="92" y="248" width="212" height="122"/></g>
+    </svg>
+    <button id="tunnel-button">Turn on</button>
+    <p class="quiet" aria-live="polite"></p>
+  </section>
+
+  <section id="card-3">
+    <h2>What can it help&nbsp;with?</h2>
+    <div class="things">
+      <button class="thing"><svg aria-hidden="true"><use href="#cloud"/></svg><b>Public wifi</b></button>
+      <button class="thing"><svg aria-hidden="true"><use href="#cloak"/></svg><b>Hiding your address</b></button>
+      <button class="thing"><svg aria-hidden="true"><use href="#computer"/></svg><b>Reaching work or&nbsp;school</b></button>
+    </div>
+    <svg class="scene" viewBox="0 30 400 350" role="img" aria-label="A duck in front of a tunnel">
+      <use href="#tunnel" x="90" y="130" width="310" height="240"/>
+      <use href="#duck" x="0" y="150" width="220" height="216.3"/>
+    </svg>
+    <p aria-live="polite">Tap all three</p>
+  </section>
+
+  <section id="card-4">
+    <h2>What can it do?</h2>
+    <svg class="scene" viewBox="10 20 620 386" aria-hidden="true">
+      <g class="start-part"><path d="M30 384H610" stroke="#5a5e6b" stroke-width="26" stroke-linecap="round"/><use href="#duck" x="30" y="206" width="190" height="186.8"/><use href="#cloud" x="400" y="176" width="210" height="210"/></g>
+      <g class="can-part"><path d="M30 384H610" stroke="#5a5e6b" stroke-width="26" stroke-linecap="round"/><use href="#cloud" x="440" y="196" width="180" height="180"/><use href="#tunnel" x="170" y="150" width="310" height="240"/><use href="#duck" x="20" y="214" width="180" height="177"/><use href="#green-check" x="290" y="40" width="110" height="110"/></g>
+      <g class="cant-part"><use href="#duck" x="30" y="196" width="204" height="200.6"/><use href="#envelope" x="290" y="130" width="250" height="250"/><path d="M475 -6V44" stroke="#c9d1dc" stroke-width="4"/><use href="#hook" x="343" y="24" width="200" height="200"/><use href="#red-cross" x="480" y="280" width="110" height="110"/></g>
+    </svg>
+    <div class="switch">
+      <button data-side="can" aria-pressed="false">It can</button>
+      <button data-side="cant" aria-pressed="false">It can’t</button>
+    </div>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-5" class="box-closed">
+    <h2>VPN on. Can you still get&nbsp;tricked?</h2>
+    <svg class="scene" viewBox="0 10 400 376" aria-hidden="true">
+      <use href="#tunnel" x="70" y="130" width="330" height="250"/>
+      <use href="#duck" x="0" y="190" width="190" height="186.8"/>
+      <g class="flying-thing"><use href="#envelope" x="30" y="70" width="130" height="130"/><path d="M137 -14V26" stroke="#c9d1dc" stroke-width="4"/><use href="#hook" x="58" y="14" width="120" height="120"/></g>
+    </svg>
+    <div class="answers side-by-side">
+      <button id="right-answer">Yes</button>
+      <button id="wrong-answer">No</button>
+    </div>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-6">
+    <svg class="scene" viewBox="0 0 400 400" role="img" aria-label="A happy duck in front of a private tunnel">
+      <circle cx="200" cy="200" r="198"/>
+      <use href="#cloud" x="230" y="50" width="120" height="120"/>
+      <use href="#tunnel" x="126" y="150" width="236" height="190"/>
+      <g class="happy-duck"><use href="#duck" x="40" y="164" width="200" height="196.7"/></g>
+    </svg>
+    <h2>VPN = a private tunnel for your&nbsp;internet</h2>
+    <div class="last-buttons">
+      <a class="big-link" href="../index.html">All lessons</a>
+      <button id="play-again">Play again</button>
+    </div>
+    <small>The VPN company may see your traffic. Pick one you trust. Simple tips. Nothing makes you 100% safe.</small>
+  </section>
+
+</main>
+
+<div id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<button id="next-button" aria-label="Next">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+</body>
+</html>
